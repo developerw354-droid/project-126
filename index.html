@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrightFuture Academy — Landing Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small custom tweaks */
+    .glass {
+      background: linear-gradient(135deg, rgba(255,255,255,0.85), rgba(250,250,255,0.75));
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 antialiased">
+  <main class="min-h-screen flex items-center justify-center py-12 px-6">
+    <section class="glass w-full max-w-4xl rounded-2xl shadow-xl border border-gray-200 overflow-hidden">
+      <!-- Top bar (brand + quick links) -->
+      <div class="flex items-center justify-between gap-4 px-6 py-4 border-b border-gray-100">
+        <div class="flex items-center gap-3">
+          <div class="flex items-center justify-center h-10 w-10 rounded-lg bg-indigo-600 text-white font-semibold">BF</div>
+          <div>
+            <h1 class="text-lg font-semibold text-gray-800">BrightFuture Academy</h1>
+            <p class="text-xs text-gray-500">Nurturing Minds • Shaping Futures</p>
+          </div>
+        </div>
+        <nav class="hidden sm:flex items-center gap-4 text-sm">
+          <a href="#" class="text-gray-600 hover:text-indigo-600">About</a>
+          <a href="#" class="text-gray-600 hover:text-indigo-600">Admissions</a>
+          <a href="#" class="text-gray-600 hover:text-indigo-600">Programs</a>
+          <a href="#" class="px-3 py-1 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-100 hover:bg-indigo-100">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Main content (hero + highlights) -->
+      <div class="px-6 py-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <!-- Left: text content -->
+        <div class="space-y-6">
+          <h2 class="text-3xl font-bold text-gray-800">A Modern School for Curious Learners</h2>
+          <p class="text-gray-600">At BrightFuture Academy, we combine academic excellence with character development to prepare students for a lifelong journey of learning. Our student-centered approach fosters creativity, critical thinking, and compassion.</p>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="#" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 text-white rounded-md shadow-sm hover:bg-indigo-700">
+              Enroll Now
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+              </svg>
+            </a>
+            <a href="#" class="inline-flex items-center gap-2 px-4 py-2 border border-indigo-200 text-indigo-700 rounded-md hover:bg-indigo-50">
+              Learn More
+            </a>
+          </div>
+
+          <div class="flex gap-4 mt-2">
+            <div class="flex items-center gap-3">
+              <div class="h-12 w-12 rounded-full bg-indigo-50 flex items-center justify-center text-indigo-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422A12.083 12.083 0 0118 20.5a12.083 12.083 0 01-6 2.922A12.083 12.083 0 016 20.5c0-3.029.64-5.829 2.16-8.122L12 14z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-gray-800">Small Class Sizes</div>
+                <div class="text-xs text-gray-500">Personalized attention for each student</div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <div class="h-12 w-12 rounded-full bg-green-50 flex items-center justify-center text-green-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m2 0a8 8 0 10-8 8 8 8 0 008-8z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-gray-800">Holistic Programs</div>
+                <div class="text-xs text-gray-500">STEM, Arts, Sports & Leadership</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: image / media -->
+        <div class="rounded-lg overflow-hidden bg-gray-100">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5b2c0f8b0c2a7b7f0b6b7c6c1e3a6d2a" alt="Students collaborating in a classroom" class="w-full h-64 object-cover">
+          <div class="px-5 py-4 bg-white">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-sm text-gray-500">Upcoming Open Day</div>
+                <div class="text-sm font-semibold text-gray-800">Saturday, June 12 • 10:00 AM</div>
+              </div>
+              <a href="#" class="text-sm text-indigo-600 font-medium hover:underline">Register</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom quick contact bar inside same section -->
+      <div class="px-6 py-4 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="text-sm text-gray-600">Contact us: <span class="font-semibold text-gray-800">admissions@brightfuture.edu</span> • <span class="font-semibold text-gray-800">+1 (555) 123-4567</span></div>
+        <div class="flex items-center gap-3">
+          <a href="#" class="text-xs px-3 py-2 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-100 hover:bg-indigo-100">Schedule a Tour</a>
+          <a href="#" class="text-xs px-3 py-2 rounded-md bg-gray-100 text-gray-700 border border-gray-200 hover:bg-gray-200">Download Prospectus</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
